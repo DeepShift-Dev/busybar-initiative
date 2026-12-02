@@ -7,6 +7,15 @@ gray) gives the game master the whole order, the round, and every effect with th
 a fight needs no typing: heroes and monsters are picked from a list drawn for the app, and each one's initiative
 is set with the wheel. It works with any game that takes turns in an order.
 
+<img src="screenshots/front-1@8x.png" width="576" alt="Whose turn it is: Mira the wizard, with the Dragon next">
+<img src="screenshots/front-3@8x.png" width="576" alt="An effect on the Dragon: Burn for 2 rounds">
+<img src="screenshots/front-2@8x.png" width="576" alt="Victory: a treasure chest with gold flying out">
+<img src="screenshots/front-4@8x.png" width="576" alt="A tip card: Back takes the last turn back, then leaves">
+<img src="screenshots/back-1@8x.png" width="480" alt="The back display: round 2 in initiative order, each effect with the rounds it has left, and the help lines">
+<img src="screenshots/back-3@8x.png" width="480" alt="The back display: choosing an effect for the Dragon from Poison, Burn, Stun, Slow and Sleep">
+<img src="screenshots/back-4@8x.png" width="480" alt="The back display: setting how many rounds Stun lasts on the Dragon">
+<img src="screenshots/back-2@8x.png" width="480" alt="The back display: Declare victory? All foes are down. Start: yes, Back: no">
+
 ## How to use it
 
 | Control | Setting up | In a fight |
