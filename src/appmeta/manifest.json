@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.initiatv",
+  "name": "Initiative",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "Turn order for tabletop RPG fights. The table sees whose turn it is; the game master sees the whole order and effects.",
+  "author": "DeepShift-Dev",
+  "heap_size_kib": 128
+}

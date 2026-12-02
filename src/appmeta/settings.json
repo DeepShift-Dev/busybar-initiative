@@ -1,0 +1,63 @@
+{
+  "format_version": 1,
+  "version": 4,
+  "fields": {
+    "names": {
+      "type": "string",
+      "label": "Party names",
+      "description": "The players' characters, separated by commas, up to 10 letters each. Add a role after a name to give it that icon: knight, archer, rogue, wizard, healer, bard, brawler, shaman, ally. Example: Mira wizard, Tobin knight, Ash",
+      "max_length": 120,
+      "default": ""
+    },
+    "facing": {
+      "type": "enum",
+      "label": "Main display faces",
+      "description": "Players: the main display always shows whose turn it is, and you work from the back display. Me: the main display follows the wheel and the menus.",
+      "default": "players",
+      "options": [
+        {
+          "value": "players",
+          "label": "Players"
+        },
+        {
+          "value": "me",
+          "label": "Me"
+        }
+      ]
+    },
+    "secret": {
+      "type": "boolean",
+      "label": "Hide monsters",
+      "description": "When the main display faces the players, it says Foe for every monster. The back display shows everything.",
+      "default": false
+    },
+    "animation": {
+      "type": "boolean",
+      "label": "Turn animation",
+      "description": "A slash sweeps across the main display as the turn passes, and the fight's start, each round and victory are animated. Off: the words alone.",
+      "default": true
+    },
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "A short sound for each turn, round, effect and fallen fighter. Off: silent; the lights still blink.",
+      "default": true
+    },
+    "show_tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "default": "once",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ]
+    }
+  }
+}
